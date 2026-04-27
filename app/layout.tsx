@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata = {
-  title: "Barbarce",
-  description: "Platform belajar bareng Cece",
+export const metadata: Metadata = {
+  title: "Barbarce - Adaptive Learning AI",
+  description: "Platform belajar adaptif dengan AI khusus buat kamu.",
+  other: {
+    "dicoding:email": "ceceaditya893@gmail.com",
+  },
 };
 
 export default function RootLayout({
